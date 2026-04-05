@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "46623822304",
+    "project_id": "midterm-2026-82f09",
+    "storage_bucket": "midterm-2026-82f09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46623822304:android:a1cac9b997cd47e9335b85",
+        "android_client_info": {
+          "package_name": "com.example.midterm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLs1OhryIZOUypl-Fqa_QPA1tqA3CEMbE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
